@@ -11,10 +11,10 @@
 Yuh, takon-takon air. [jeda]
 
 ## S3 · 6–11
-Di bawah tanah ada pipa panjang, dari tandon sampai rumah kamu.
+Di bawah tanah ada pipa panjang, dari reservoir sampai rumah kamu.
 
 ## S4 · 11–21
-Air Tirta Ayu turun sendiri dari reservoir, tandon raksasa di tempat tinggi. [jeda 0.4] Lewat pipa besar, lalu pipa kecil, sampai ke keran kamu.
+Air Tirta Ayu mengalir karena gravitasi, turun dari reservoir, tandon raksasa di tempat tinggi. [jeda 0.4] Lewat pipa besar, lalu pipa kecil, sampai ke keran kamu.
 
 ## S5 · 21–27
 Waktu pipa diperbaiki, alirannya ditutup dulu. [jeda 0.4] Airnya habis, pipanya kosong.
@@ -39,10 +39,10 @@ Makanya tiap daerah beda waktunya. Tergantung tinggi rendahnya, jauh dekatnya, d
 
 ## Cek Penonton Awam
 - Pesan utama dalam satu kalimat sehari-hari: Setelah pipa dibenerin, air butuh waktu untuk mengisi pipa yang kosong dan membuang angin dulu, jadi tunggu sebentar dan cek info di Tiray.
-- Istilah teknis yang tersisa (maks 3) → penjelasan awam: reservoir → tandon raksasa di tempat tinggi; katup udara → lubang kecil di titik tertinggi pipa untuk membuang angin. ("Tekanan" diganti "dorongan air", "pipa transmisi/distribusi" diganti "pipa besar/pipa kecil".)
+- Istilah teknis yang tersisa (maks 3) → penjelasan awam: reservoir → di layar ditulis "Reservoir (tandon)" saat pertama disebut, lalu dijelaskan "tandon raksasa di tempat tinggi"; gravitasi → air turun dari tempat tinggi ke tempat rendah (chevron menuruni lereng); katup udara → lubang kecil di titik tertinggi pipa untuk membuang angin. ("Tekanan" diganti "dorongan air", "pipa transmisi/distribusi" diganti "pipa besar/pipa kecil".)
 - Konsep abstrak → analogi: pipa kosong yang terisi pelan dan angin yang bikin air nyendat → selang taman yang baru dinyalakan. Analogi selang tidak diganti sampai akhir.
 - [x] Tanpa singkatan / satuan teknis mentah (tanpa angka, tanpa satuan; "WhatsApp" ditulis lengkap)
-- [x] Tiap istilah di narasi terlihat di layar pada saat yang sama (tanah dibuka, tandon, pipa besar, pipa kecil, keran, katup ditutup, pipa kosong, air mengisi, angin + katup udara, jarum dorongan air, layar Tiray, kartu WhatsApp)
+- [x] Tiap istilah di narasi terlihat di layar pada saat yang sama (tanah dibuka, reservoir, arah turun karena gravitasi, pipa besar, pipa kecil, keran, katup ditutup, pipa kosong, air mengisi, angin + katup udara, jarum dorongan air, layar Tiray, kartu WhatsApp)
 - [x] Tetap dipahami tanpa suara (header per bab + label maks 7 kata + caption karaoke)
 
 ## Catatan rekaman ElevenLabs

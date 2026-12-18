@@ -54,7 +54,7 @@ interface Chapter {
 const CHAPTERS: Chapter[] = [
   { from: 0, before: 'Pipa udah beres,', keyword: 'air belum ngalir?' },
   { from: SCENE.S3[0], before: 'Di bawah tanah ada', keyword: 'pipa panjang' },
-  { from: SCENE.S4[0], before: 'Air turun', keyword: 'sendiri', after: 'dari tempat tinggi' },
+  { from: SCENE.S4[0], before: 'Air mengalir karena', keyword: 'gravitasi' },
   { from: SCENE.S5[0], before: 'Pipa diperbaiki, aliran', keyword: 'ditutup', color: BEDAH_SEMANTIC.problem },
   { from: SCENE.S6[0], before: 'Dibuka lagi,', keyword: 'pipa terisi', after: 'pelan-pelan' },
   { from: SCENE.S7[0], before: 'Angin', keyword: 'terjebak', after: 'harus dibuang' },
@@ -81,6 +81,7 @@ const SFX: [number, string, number, number][] = [
   [T.peel, 'transition-swipe', 0.38, 40],
   pop(T.lblTank),
   pop(T.lblHome),
+  pop(T.lblGravity),
   pop(T.lblReservoir),
   [T.flowChev[0], 'o5', 0.28, 60],
   pop(T.lblMain),
@@ -244,8 +245,8 @@ export const MainVideo: React.FC = () => {
 
       {/* chevron aliran (digeser ke depan pipa supaya tidak menutup air) */}
       <ChevronTrail from={P(lift(pointAt(MAIN, 0.3)))} to={P(lift(pointAt(MAIN, 1.5)))} color={BLUE} opacity={flowOn} size={30} />
-      <ChevronTrail from={P(lift(pointAt(MAIN, 2.7)))} to={P(lift(pointAt(MAIN, 4.0)))} color={BLUE} opacity={flowOn * ip(frame, [...T.tankToO], [0, 1])} size={30} />
-      <ChevronTrail from={P(lift(pointAt(DIST, 1.0)))} to={P(lift(pointAt(DIST, 2.6)))} color={BLUE} opacity={flowOn * ip(frame, [...T.tankToO], [0, 1])} size={30} />
+      <ChevronTrail from={P(lift(pointAt(MAIN, 2.7)))} to={P(lift(pointAt(MAIN, 4.0)))} color={BLUE} opacity={flowOn} size={30} />
+      <ChevronTrail from={P(lift(pointAt(DIST, 1.0)))} to={P(lift(pointAt(DIST, 2.6)))} color={BLUE} opacity={flowOn} size={30} />
       {fillingMain ? <ChevronTrail from={P(lift(pointAt(MAIN, mainFront - 0.7)))} to={P(lift(pointAt(MAIN, mainFront + 0.5)))} color={BLUE} size={32} speed={1.5} /> : null}
       {fillingDist ? <ChevronTrail from={P(lift(pointAt(DIST, distFront - 0.7)))} to={P(lift(pointAt(DIST, distFront + 0.5)))} color={BLUE} size={32} speed={1.5} /> : null}
       <ChevronTrail from={P([0.3, AIRV_Y + 0.55, HUMP[2]])} to={P([0.3, AIRV_Y + 1.15, HUMP[2]])} color="#C98A0C" opacity={vent} size={32} speed={1.4} />
@@ -282,10 +283,12 @@ export const MainVideo: React.FC = () => {
       </div>
 
       {/* ---------- label bagian (titik = warna bagiannya) ---------- */}
-      <LapisLabel stylePreset={STYLE} anchor={P([0, TANK.y + 0.7, TANK.z])} offset={[90, -110]} text="Tandon" color={C_WATER} start={T.lblTank[0]} end={T.lblTank[1]} />
+      <LapisLabel stylePreset={STYLE} anchor={P([0, TANK.y + 0.7, TANK.z])} offset={[90, -110]} text="Reservoir (tandon)" color={C_WATER} start={T.lblTank[0]} end={T.lblTank[1]} />
       <LapisLabel stylePreset={STYLE} anchor={P([HOUSE.x + 0.2, HOUSE_Y + 0.7, HOUSE.z])} offset={[80, 170]} text="Rumah kamu" color={C_TAP} start={T.lblHome[0]} end={T.lblHome[1]} />
 
-      <LapisLabel stylePreset={STYLE} anchor={P([0, TANK.y + 0.55, TANK.z])} offset={[120, -210]} text="Reservoir (tandon)" color={C_WATER} start={T.lblReservoir[0]} end={T.lblReservoir[1]} />
+      {/* gravitasi: label di lereng + chevron menuruni pipa, masih di bidikan utuh supaya tinggi-rendahnya terlihat */}
+      <LapisLabel stylePreset={STYLE} anchor={P(pointAt(MAIN, 3.1))} offset={[120, -70]} text="Gravitasi" color={C_WATER} start={T.lblGravity[0]} end={T.lblGravity[1]} />
+      <LapisLabel stylePreset={STYLE} anchor={P([0, TANK.y + 0.55, TANK.z])} offset={[120, -210]} text="Di tempat tinggi" color={C_WATER} start={T.lblReservoir[0]} end={T.lblReservoir[1]} />
       <LapisLabel stylePreset={STYLE} anchor={P(pointAt(MAIN, 3.4))} offset={[110, -90]} text="Pipa besar" color={C_PIPE} start={T.lblMain[0]} end={T.lblMain[1]} />
       <LapisLabel stylePreset={STYLE} anchor={P(pointAt(DIST, 1.8))} offset={[110, 60]} text="Pipa kecil" color={C_PIPE} start={T.lblDist[0]} end={T.lblDist[1]} />
 
