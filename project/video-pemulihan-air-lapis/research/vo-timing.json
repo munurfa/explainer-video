@@ -6,7 +6,7 @@
   "lang": "id",
   "fps": 30,
   "wpsBudget": 2.5,
-  "totalMs": 60320,
+  "totalMs": 60340,
   "totalFrames": 1810,
   "scenes": [
     {
@@ -19,13 +19,13 @@
         3
       ],
       "startMs": 0,
-      "endMs": 2690,
+      "endMs": 2590,
       "voStartMs": 0,
-      "voEndMs": 2600,
+      "voEndMs": 2500,
       "startFrame": 0,
-      "durationInFrames": 81,
+      "durationInFrames": 78,
       "words": 7,
-      "wordsPerSec": 2.69
+      "wordsPerSec": 2.8
     },
     {
       "id": "S2",
@@ -34,14 +34,14 @@
         3,
         6
       ],
-      "startMs": 2690,
-      "endMs": 4390,
-      "voStartMs": 2840,
-      "voEndMs": 4300,
-      "startFrame": 81,
-      "durationInFrames": 51,
+      "startMs": 2590,
+      "endMs": 4250,
+      "voStartMs": 2740,
+      "voEndMs": 4160,
+      "startFrame": 78,
+      "durationInFrames": 50,
       "words": 3,
-      "wordsPerSec": 2.05
+      "wordsPerSec": 2.11
     },
     {
       "id": "S3",
@@ -50,14 +50,14 @@
         6,
         11
       ],
-      "startMs": 4390,
-      "endMs": 8470,
-      "voStartMs": 4540,
-      "voEndMs": 8380,
-      "startFrame": 132,
-      "durationInFrames": 122,
+      "startMs": 4250,
+      "endMs": 8370,
+      "voStartMs": 4400,
+      "voEndMs": 8260,
+      "startFrame": 128,
+      "durationInFrames": 123,
       "words": 11,
-      "wordsPerSec": 2.86
+      "wordsPerSec": 2.85
     },
     {
       "id": "S4",
@@ -66,14 +66,14 @@
         11,
         21
       ],
-      "startMs": 8470,
-      "endMs": 16830,
-      "voStartMs": 8620,
-      "voEndMs": 16760,
-      "startFrame": 254,
-      "durationInFrames": 251,
-      "words": 22,
-      "wordsPerSec": 2.7
+      "startMs": 8370,
+      "endMs": 17690,
+      "voStartMs": 8520,
+      "voEndMs": 17560,
+      "startFrame": 251,
+      "durationInFrames": 280,
+      "words": 24,
+      "wordsPerSec": 2.65
     },
     {
       "id": "S5",
@@ -82,14 +82,14 @@
         21,
         27
       ],
-      "startMs": 16830,
-      "endMs": 21750,
-      "voStartMs": 16980,
-      "voEndMs": 21620,
-      "startFrame": 505,
-      "durationInFrames": 148,
+      "startMs": 17690,
+      "endMs": 22590,
+      "voStartMs": 17840,
+      "voEndMs": 22440,
+      "startFrame": 531,
+      "durationInFrames": 147,
       "words": 10,
-      "wordsPerSec": 2.16
+      "wordsPerSec": 2.17
     },
     {
       "id": "S6",
@@ -98,14 +98,14 @@
         27,
         37
       ],
-      "startMs": 21750,
-      "endMs": 29410,
-      "voStartMs": 21900,
-      "voEndMs": 29560,
-      "startFrame": 653,
-      "durationInFrames": 229,
+      "startMs": 22590,
+      "endMs": 30250,
+      "voStartMs": 22740,
+      "voEndMs": 30220,
+      "startFrame": 678,
+      "durationInFrames": 230,
       "words": 21,
-      "wordsPerSec": 2.74
+      "wordsPerSec": 2.81
     },
     {
       "id": "S7",
@@ -114,14 +114,14 @@
         37,
         48
       ],
-      "startMs": 29410,
-      "endMs": 37890,
-      "voStartMs": 29560,
-      "voEndMs": 37780,
-      "startFrame": 882,
-      "durationInFrames": 255,
+      "startMs": 30250,
+      "endMs": 38230,
+      "voStartMs": 30400,
+      "voEndMs": 38160,
+      "startFrame": 908,
+      "durationInFrames": 239,
       "words": 23,
-      "wordsPerSec": 2.8
+      "wordsPerSec": 2.96
     },
     {
       "id": "S8",
@@ -130,14 +130,14 @@
         48,
         55
       ],
-      "startMs": 37890,
-      "endMs": 43230,
-      "voStartMs": 38040,
-      "voEndMs": 43160,
-      "startFrame": 1137,
-      "durationInFrames": 160,
+      "startMs": 38230,
+      "endMs": 43350,
+      "voStartMs": 38380,
+      "voEndMs": 43260,
+      "startFrame": 1147,
+      "durationInFrames": 154,
       "words": 13,
-      "wordsPerSec": 2.54
+      "wordsPerSec": 2.66
     },
     {
       "id": "S9",
@@ -146,14 +146,14 @@
         55,
         62
       ],
-      "startMs": 43230,
-      "endMs": 49390,
-      "voStartMs": 43380,
-      "voEndMs": 49180,
-      "startFrame": 1297,
-      "durationInFrames": 185,
+      "startMs": 43350,
+      "endMs": 49570,
+      "voStartMs": 43500,
+      "voEndMs": 49440,
+      "startFrame": 1301,
+      "durationInFrames": 186,
       "words": 13,
-      "wordsPerSec": 2.24
+      "wordsPerSec": 2.19
     },
     {
       "id": "S10",
@@ -162,14 +162,14 @@
         62,
         71
       ],
-      "startMs": 49390,
-      "endMs": 56050,
-      "voStartMs": 49540,
-      "voEndMs": 55980,
-      "startFrame": 1482,
-      "durationInFrames": 200,
+      "startMs": 49570,
+      "endMs": 55930,
+      "voStartMs": 49720,
+      "voEndMs": 56080,
+      "startFrame": 1487,
+      "durationInFrames": 191,
       "words": 18,
-      "wordsPerSec": 2.8
+      "wordsPerSec": 2.83
     },
     {
       "id": "S11",
@@ -180,14 +180,14 @@
         71,
         75
       ],
-      "startMs": 56050,
-      "endMs": 60320,
-      "voStartMs": 56200,
-      "voEndMs": 59120,
-      "startFrame": 1682,
-      "durationInFrames": 128,
+      "startMs": 55930,
+      "endMs": 60340,
+      "voStartMs": 56080,
+      "voEndMs": 59140,
+      "startFrame": 1678,
+      "durationInFrames": 132,
       "words": 6,
-      "wordsPerSec": 2.05
+      "wordsPerSec": 1.96
     }
   ]
 }

@@ -29,6 +29,14 @@ export function w(scene: SceneId, text: string, nth = 0): number {
   if (!hit) throw new Error(`kata "${text}" (${nth}) tidak ada di ${scene}`);
   return fr(hit.startMs);
 }
+/** Seperti `w()`, tetapi mencoba beberapa kata berurutan. Dipakai saat naskah direvisi dan rekaman baru belum masuk. */
+export function wAny(scene: SceneId, texts: string[], nth = 0): number {
+  for (const t of texts) {
+    const hit = WORDS.filter((x) => x.scene === scene && norm(x.text) === norm(t))[nth];
+    if (hit) return fr(hit.startMs);
+  }
+  throw new Error(`tidak ada kata ${texts.join(' / ')} di ${scene}`);
+}
 /** Frame akhir kata terakhir di scene (narasi scene itu selesai). */
 const said = (scene: SceneId) => fr(Math.max(...WORDS.filter((x) => x.scene === scene).map((x) => x.endMs)));
 
@@ -61,16 +69,17 @@ export const T = {
   peel,
   peelEach: 22,
   peelGap: 12,
-  lblTank: [w('S3', 'tandon') - 6, S.S3[1] - 6] as Span,
+  lblTank: [wAny('S3', ['reservoir', 'tandon']) - 6, S.S3[1] - 6] as Span,
   lblHome: [w('S3', 'rumah') - 6, S.S3[1] - 6] as Span,
 
-  /* S4 bab 01 ALIRAN */
-  toTank: [S.S3[1] - 6, S.S3[1] + 22] as Span,
-  lblReservoir: [w('S4', 'reservoir,') - 8, w('S4', 'Lewat') - 8] as Span,
+  /* S4 bab 01 ALIRAN: "mengalir karena gravitasi" ditunjukkan dulu di bidikan utuh, baru kamera mendekat ke reservoir */
+  lblGravity: [wAny('S4', ['mengalir', 'turun']) - 4, w('S4', 'reservoir,') - 8] as Span,
+  toTank: [w('S4', 'reservoir,') - 10, w('S4', 'reservoir,') + 16] as Span,
+  lblReservoir: [w('S4', 'tandon') - 4, w('S4', 'Lewat') - 8] as Span,
   tankToO: [w('S4', 'Lewat') - 10, w('S4', 'Lewat') + 18] as Span,
-  lblMain: [w('S4', 'besar,') + 1, w('S4', 'kecil,') - 2] as Span,
+  lblMain: [w('S4', 'Lewat') + 2, w('S4', 'kecil,') - 2] as Span,
   lblDist: [w('S4', 'kecil,'), S.S4[1] - 4] as Span,
-  flowChev: [w('S4', 'turun'), S.S4[1] - 2] as Span,
+  flowChev: [wAny('S4', ['mengalir', 'turun']) - 4, S.S4[1] - 2] as Span,
 
   /* S5 bab 02 PERBAIKAN */
   toValve: [S.S5[0] - 2, S.S5[0] + 26] as Span,

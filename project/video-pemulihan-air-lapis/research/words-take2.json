@@ -1,0 +1,1194 @@
+[
+  {
+    "text": "Pipa",
+    "startMs": 0,
+    "endMs": 380,
+    "role": "keyword",
+    "effect": "blur-sharp",
+    "scene": "S1"
+  },
+  {
+    "text": "udah",
+    "startMs": 380,
+    "endMs": 520,
+    "role": "support",
+    "effect": "draw-underline",
+    "scene": "S1"
+  },
+  {
+    "text": "dibenerin,",
+    "startMs": 520,
+    "endMs": 1300,
+    "role": "keyword",
+    "effect": "tracking-lock",
+    "scene": "S1"
+  },
+  {
+    "text": "kok",
+    "startMs": 1680,
+    "endMs": 1840,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S1"
+  },
+  {
+    "text": "air",
+    "startMs": 1840,
+    "endMs": 2160,
+    "role": "keyword",
+    "effect": "tracking-lock",
+    "scene": "S1"
+  },
+  {
+    "text": "belum",
+    "startMs": 2160,
+    "endMs": 2420,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S1"
+  },
+  {
+    "text": "ngalir?",
+    "startMs": 2420,
+    "endMs": 2920,
+    "role": "support",
+    "effect": "blur-sharp",
+    "scene": "S1"
+  },
+  {
+    "text": "Yuh,",
+    "startMs": 3320,
+    "endMs": 3700,
+    "role": "support",
+    "effect": "tracking-lock",
+    "scene": "S2"
+  },
+  {
+    "text": "takon-takon",
+    "startMs": 3960,
+    "endMs": 4480,
+    "role": "keyword",
+    "effect": "split-merge",
+    "scene": "S2"
+  },
+  {
+    "text": "air.",
+    "startMs": 4480,
+    "endMs": 4940,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S2"
+  },
+  {
+    "text": "Di",
+    "startMs": 5460,
+    "endMs": 5640,
+    "role": "connector",
+    "effect": "spring-pop",
+    "scene": "S3"
+  },
+  {
+    "text": "bawah",
+    "startMs": 5640,
+    "endMs": 5880,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S3"
+  },
+  {
+    "text": "tanah",
+    "startMs": 5880,
+    "endMs": 6320,
+    "role": "keyword",
+    "effect": "slide-mask",
+    "scene": "S3"
+  },
+  {
+    "text": "ada",
+    "startMs": 6320,
+    "endMs": 6540,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S3"
+  },
+  {
+    "text": "pipa",
+    "startMs": 6540,
+    "endMs": 6860,
+    "role": "support",
+    "effect": "split-merge",
+    "scene": "S3"
+  },
+  {
+    "text": "panjang,",
+    "startMs": 6860,
+    "endMs": 7420,
+    "role": "keyword",
+    "effect": "spring-pop",
+    "scene": "S3"
+  },
+  {
+    "text": "dari",
+    "startMs": 7680,
+    "endMs": 7940,
+    "role": "connector",
+    "effect": "flip-3d",
+    "scene": "S3"
+  },
+  {
+    "text": "reservoir",
+    "startMs": 7940,
+    "endMs": 8420,
+    "role": "keyword",
+    "effect": "mask-up",
+    "scene": "S3"
+  },
+  {
+    "text": "sampai",
+    "startMs": 8420,
+    "endMs": 9100,
+    "role": "support",
+    "effect": "slide-mask",
+    "scene": "S3"
+  },
+  {
+    "text": "rumah",
+    "startMs": 9100,
+    "endMs": 9400,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S3"
+  },
+  {
+    "text": "kamu.",
+    "startMs": 9400,
+    "endMs": 9820,
+    "role": "keyword",
+    "effect": "blur-sharp",
+    "scene": "S3"
+  },
+  {
+    "text": "Air",
+    "startMs": 10240,
+    "endMs": 10460,
+    "role": "support",
+    "effect": "split-merge",
+    "scene": "S4"
+  },
+  {
+    "text": "Tirta",
+    "startMs": 10460,
+    "endMs": 10820,
+    "role": "support",
+    "effect": "slide-mask",
+    "scene": "S4"
+  },
+  {
+    "text": "Ayu",
+    "startMs": 10820,
+    "endMs": 11120,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S4"
+  },
+  {
+    "text": "mengalir",
+    "startMs": 11120,
+    "endMs": 11620,
+    "role": "keyword",
+    "effect": "mask-up",
+    "scene": "S4"
+  },
+  {
+    "text": "karena",
+    "startMs": 11620,
+    "endMs": 11900,
+    "role": "support",
+    "effect": "slide-mask",
+    "scene": "S4"
+  },
+  {
+    "text": "gravitasi,",
+    "startMs": 11900,
+    "endMs": 12680,
+    "role": "keyword",
+    "effect": "draw-underline",
+    "scene": "S4"
+  },
+  {
+    "text": "turun",
+    "startMs": 12900,
+    "endMs": 13440,
+    "role": "support",
+    "effect": "split-merge",
+    "scene": "S4"
+  },
+  {
+    "text": "dari",
+    "startMs": 13440,
+    "endMs": 13640,
+    "role": "connector",
+    "effect": "wipe-highlight",
+    "scene": "S4"
+  },
+  {
+    "text": "reservoir,",
+    "startMs": 13640,
+    "endMs": 14240,
+    "role": "keyword",
+    "effect": "split-merge",
+    "scene": "S4"
+  },
+  {
+    "text": "tandon",
+    "startMs": 14660,
+    "endMs": 14960,
+    "role": "support",
+    "effect": "draw-underline",
+    "scene": "S4"
+  },
+  {
+    "text": "raksasa",
+    "startMs": 14960,
+    "endMs": 15480,
+    "role": "keyword",
+    "effect": "mask-up",
+    "scene": "S4"
+  },
+  {
+    "text": "di",
+    "startMs": 15480,
+    "endMs": 15780,
+    "role": "connector",
+    "effect": "wipe-highlight",
+    "scene": "S4"
+  },
+  {
+    "text": "tempat",
+    "startMs": 15780,
+    "endMs": 16160,
+    "role": "support",
+    "effect": "tracking-lock",
+    "scene": "S4"
+  },
+  {
+    "text": "tinggi.",
+    "startMs": 16160,
+    "endMs": 16600,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S4"
+  },
+  {
+    "text": "Lewat",
+    "startMs": 16920,
+    "endMs": 17140,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S4"
+  },
+  {
+    "text": "pipa",
+    "startMs": 17140,
+    "endMs": 17420,
+    "role": "keyword",
+    "effect": "spring-pop",
+    "scene": "S4"
+  },
+  {
+    "text": "besar,",
+    "startMs": 17420,
+    "endMs": 17780,
+    "role": "support",
+    "effect": "split-merge",
+    "scene": "S4"
+  },
+  {
+    "text": "lalu",
+    "startMs": 18240,
+    "endMs": 18480,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S4"
+  },
+  {
+    "text": "pipa",
+    "startMs": 18480,
+    "endMs": 18740,
+    "role": "support",
+    "effect": "slide-mask",
+    "scene": "S4"
+  },
+  {
+    "text": "kecil,",
+    "startMs": 18740,
+    "endMs": 19180,
+    "role": "keyword",
+    "effect": "tracking-lock",
+    "scene": "S4"
+  },
+  {
+    "text": "sampai",
+    "startMs": 19420,
+    "endMs": 19860,
+    "role": "support",
+    "effect": "slot-roll",
+    "scene": "S4"
+  },
+  {
+    "text": "ke",
+    "startMs": 19860,
+    "endMs": 20060,
+    "role": "connector",
+    "effect": "wipe-highlight",
+    "scene": "S4"
+  },
+  {
+    "text": "keran",
+    "startMs": 20060,
+    "endMs": 20300,
+    "role": "support",
+    "effect": "blur-sharp",
+    "scene": "S4"
+  },
+  {
+    "text": "kamu.",
+    "startMs": 20300,
+    "endMs": 20700,
+    "role": "keyword",
+    "effect": "split-merge",
+    "scene": "S4"
+  },
+  {
+    "text": "Waktu",
+    "startMs": 21020,
+    "endMs": 21260,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S5"
+  },
+  {
+    "text": "pipa",
+    "startMs": 21260,
+    "endMs": 21600,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S5"
+  },
+  {
+    "text": "diperbaiki,",
+    "startMs": 21600,
+    "endMs": 22220,
+    "role": "keyword",
+    "effect": "slide-mask",
+    "scene": "S5"
+  },
+  {
+    "text": "alirannya",
+    "startMs": 22660,
+    "endMs": 23100,
+    "role": "keyword",
+    "effect": "flip-3d",
+    "scene": "S5"
+  },
+  {
+    "text": "ditutup",
+    "startMs": 23100,
+    "endMs": 23560,
+    "role": "keyword",
+    "effect": "blur-sharp",
+    "scene": "S5"
+  },
+  {
+    "text": "dulu.",
+    "startMs": 23560,
+    "endMs": 23880,
+    "role": "support",
+    "effect": "tracking-lock",
+    "scene": "S5"
+  },
+  {
+    "text": "Airnya",
+    "startMs": 24300,
+    "endMs": 24680,
+    "role": "support",
+    "effect": "slot-roll",
+    "scene": "S5"
+  },
+  {
+    "text": "habis,",
+    "startMs": 24680,
+    "endMs": 25140,
+    "role": "keyword",
+    "effect": "slide-mask",
+    "scene": "S5"
+  },
+  {
+    "text": "pipanya",
+    "startMs": 25460,
+    "endMs": 25800,
+    "role": "keyword",
+    "effect": "split-merge",
+    "scene": "S5"
+  },
+  {
+    "text": "kosong.",
+    "startMs": 25800,
+    "endMs": 26400,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S5"
+  },
+  {
+    "text": "Begitu",
+    "startMs": 26400,
+    "endMs": 27040,
+    "role": "support",
+    "effect": "slide-mask",
+    "scene": "S6"
+  },
+  {
+    "text": "dibuka",
+    "startMs": 27040,
+    "endMs": 27380,
+    "role": "keyword",
+    "effect": "blur-sharp",
+    "scene": "S6"
+  },
+  {
+    "text": "lagi,",
+    "startMs": 27380,
+    "endMs": 27820,
+    "role": "support",
+    "effect": "tracking-lock",
+    "scene": "S6"
+  },
+  {
+    "text": "air",
+    "startMs": 28140,
+    "endMs": 28340,
+    "role": "support",
+    "effect": "draw-underline",
+    "scene": "S6"
+  },
+  {
+    "text": "harus",
+    "startMs": 28340,
+    "endMs": 28700,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S6"
+  },
+  {
+    "text": "mengisi",
+    "startMs": 28700,
+    "endMs": 29080,
+    "role": "keyword",
+    "effect": "draw-underline",
+    "scene": "S6"
+  },
+  {
+    "text": "pipa",
+    "startMs": 29080,
+    "endMs": 29380,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S6"
+  },
+  {
+    "text": "besar",
+    "startMs": 29380,
+    "endMs": 29600,
+    "role": "support",
+    "effect": "slide-mask",
+    "scene": "S6"
+  },
+  {
+    "text": "dulu.",
+    "startMs": 29600,
+    "endMs": 30000,
+    "role": "support",
+    "effect": "flip-3d",
+    "scene": "S6"
+  },
+  {
+    "text": "Baru",
+    "startMs": 30260,
+    "endMs": 30760,
+    "role": "keyword",
+    "effect": "split-merge",
+    "scene": "S6"
+  },
+  {
+    "text": "pipa",
+    "startMs": 30760,
+    "endMs": 31040,
+    "role": "support",
+    "effect": "slot-roll",
+    "scene": "S6"
+  },
+  {
+    "text": "kecil,",
+    "startMs": 31040,
+    "endMs": 31420,
+    "role": "support",
+    "effect": "flip-3d",
+    "scene": "S6"
+  },
+  {
+    "text": "sedikit",
+    "startMs": 31680,
+    "endMs": 32220,
+    "role": "keyword",
+    "effect": "wipe-highlight",
+    "scene": "S6"
+  },
+  {
+    "text": "demi",
+    "startMs": 32220,
+    "endMs": 32480,
+    "role": "keyword",
+    "effect": "slot-roll",
+    "scene": "S6"
+  },
+  {
+    "text": "sedikit.",
+    "startMs": 32480,
+    "endMs": 32960,
+    "role": "keyword",
+    "effect": "blur-sharp",
+    "scene": "S6"
+  },
+  {
+    "text": "Mirip",
+    "startMs": 33240,
+    "endMs": 33520,
+    "role": "support",
+    "effect": "tracking-lock",
+    "scene": "S6"
+  },
+  {
+    "text": "selang",
+    "startMs": 33520,
+    "endMs": 33780,
+    "role": "support",
+    "effect": "slot-roll",
+    "scene": "S6"
+  },
+  {
+    "text": "taman",
+    "startMs": 33780,
+    "endMs": 34120,
+    "role": "keyword",
+    "effect": "slide-mask",
+    "scene": "S6"
+  },
+  {
+    "text": "yang",
+    "startMs": 34120,
+    "endMs": 34300,
+    "role": "connector",
+    "effect": "flip-3d",
+    "scene": "S6"
+  },
+  {
+    "text": "baru",
+    "startMs": 34300,
+    "endMs": 34520,
+    "role": "support",
+    "effect": "split-merge",
+    "scene": "S6"
+  },
+  {
+    "text": "dinyalakan.",
+    "startMs": 34520,
+    "endMs": 35140,
+    "role": "keyword",
+    "effect": "tracking-lock",
+    "scene": "S6"
+  },
+  {
+    "text": "Di",
+    "startMs": 35720,
+    "endMs": 35800,
+    "role": "connector",
+    "effect": "mask-up",
+    "scene": "S7"
+  },
+  {
+    "text": "dalam",
+    "startMs": 35800,
+    "endMs": 36000,
+    "role": "connector",
+    "effect": "split-merge",
+    "scene": "S7"
+  },
+  {
+    "text": "pipa",
+    "startMs": 36000,
+    "endMs": 36460,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S7"
+  },
+  {
+    "text": "juga",
+    "startMs": 36460,
+    "endMs": 36720,
+    "role": "support",
+    "effect": "slide-mask",
+    "scene": "S7"
+  },
+  {
+    "text": "ada",
+    "startMs": 36720,
+    "endMs": 36980,
+    "role": "keyword",
+    "effect": "flip-3d",
+    "scene": "S7"
+  },
+  {
+    "text": "angin",
+    "startMs": 36980,
+    "endMs": 37360,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S7"
+  },
+  {
+    "text": "yang",
+    "startMs": 37360,
+    "endMs": 37520,
+    "role": "connector",
+    "effect": "mask-up",
+    "scene": "S7"
+  },
+  {
+    "text": "terjebak.",
+    "startMs": 37520,
+    "endMs": 38040,
+    "role": "keyword",
+    "effect": "draw-underline",
+    "scene": "S7"
+  },
+  {
+    "text": "Angin",
+    "startMs": 38380,
+    "endMs": 38620,
+    "role": "keyword",
+    "effect": "wipe-highlight",
+    "scene": "S7"
+  },
+  {
+    "text": "ini",
+    "startMs": 38620,
+    "endMs": 38980,
+    "role": "connector",
+    "effect": "slot-roll",
+    "scene": "S7"
+  },
+  {
+    "text": "dibuang",
+    "startMs": 38980,
+    "endMs": 39560,
+    "role": "keyword",
+    "effect": "tracking-lock",
+    "scene": "S7"
+  },
+  {
+    "text": "lewat",
+    "startMs": 39560,
+    "endMs": 39860,
+    "role": "support",
+    "effect": "split-merge",
+    "scene": "S7"
+  },
+  {
+    "text": "katup",
+    "startMs": 39860,
+    "endMs": 40180,
+    "role": "keyword",
+    "effect": "slot-roll",
+    "scene": "S7"
+  },
+  {
+    "text": "udara,",
+    "startMs": 40180,
+    "endMs": 40580,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S7"
+  },
+  {
+    "text": "lubang",
+    "startMs": 40920,
+    "endMs": 41220,
+    "role": "support",
+    "effect": "split-merge",
+    "scene": "S7"
+  },
+  {
+    "text": "kecil",
+    "startMs": 41220,
+    "endMs": 41640,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S7"
+  },
+  {
+    "text": "di",
+    "startMs": 41640,
+    "endMs": 41820,
+    "role": "connector",
+    "effect": "slot-roll",
+    "scene": "S7"
+  },
+  {
+    "text": "titik",
+    "startMs": 41820,
+    "endMs": 42220,
+    "role": "support",
+    "effect": "blur-sharp",
+    "scene": "S7"
+  },
+  {
+    "text": "tertinggi.",
+    "startMs": 42220,
+    "endMs": 42740,
+    "role": "keyword",
+    "effect": "slide-mask",
+    "scene": "S7"
+  },
+  {
+    "text": "Kalau",
+    "startMs": 43020,
+    "endMs": 43240,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S7"
+  },
+  {
+    "text": "nggak,",
+    "startMs": 43240,
+    "endMs": 43560,
+    "role": "keyword",
+    "effect": "flip-3d",
+    "scene": "S7"
+  },
+  {
+    "text": "airnya",
+    "startMs": 43900,
+    "endMs": 44220,
+    "role": "support",
+    "effect": "draw-underline",
+    "scene": "S7"
+  },
+  {
+    "text": "nyendat.",
+    "startMs": 44220,
+    "endMs": 44680,
+    "role": "keyword",
+    "effect": "slide-mask",
+    "scene": "S7"
+  },
+  {
+    "text": "Setelah",
+    "startMs": 45060,
+    "endMs": 45380,
+    "role": "keyword",
+    "effect": "blur-sharp",
+    "scene": "S8"
+  },
+  {
+    "text": "pipa",
+    "startMs": 45380,
+    "endMs": 45680,
+    "role": "keyword",
+    "effect": "tracking-lock",
+    "scene": "S8"
+  },
+  {
+    "text": "penuh,",
+    "startMs": 45680,
+    "endMs": 46040,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S8"
+  },
+  {
+    "text": "dorongan",
+    "startMs": 46300,
+    "endMs": 46680,
+    "role": "keyword",
+    "effect": "blur-sharp",
+    "scene": "S8"
+  },
+  {
+    "text": "air",
+    "startMs": 46680,
+    "endMs": 46960,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S8"
+  },
+  {
+    "text": "pelan-pelan",
+    "startMs": 46960,
+    "endMs": 47740,
+    "role": "keyword",
+    "effect": "flip-3d",
+    "scene": "S8"
+  },
+  {
+    "text": "pulih.",
+    "startMs": 47740,
+    "endMs": 48180,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S8"
+  },
+  {
+    "text": "Baru",
+    "startMs": 48400,
+    "endMs": 48840,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S8"
+  },
+  {
+    "text": "deh,",
+    "startMs": 48840,
+    "endMs": 49020,
+    "role": "support",
+    "effect": "blur-sharp",
+    "scene": "S8"
+  },
+  {
+    "text": "air",
+    "startMs": 49380,
+    "endMs": 49540,
+    "role": "keyword",
+    "effect": "draw-underline",
+    "scene": "S8"
+  },
+  {
+    "text": "keluar",
+    "startMs": 49540,
+    "endMs": 49900,
+    "role": "support",
+    "effect": "flip-3d",
+    "scene": "S8"
+  },
+  {
+    "text": "dari",
+    "startMs": 49900,
+    "endMs": 50240,
+    "role": "connector",
+    "effect": "blur-sharp",
+    "scene": "S8"
+  },
+  {
+    "text": "keran.",
+    "startMs": 50240,
+    "endMs": 50620,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S8"
+  },
+  {
+    "text": "Makanya",
+    "startMs": 50920,
+    "endMs": 51400,
+    "role": "keyword",
+    "effect": "flip-3d",
+    "scene": "S9"
+  },
+  {
+    "text": "tiap",
+    "startMs": 51740,
+    "endMs": 51940,
+    "role": "support",
+    "effect": "blur-sharp",
+    "scene": "S9"
+  },
+  {
+    "text": "daerah",
+    "startMs": 51940,
+    "endMs": 52460,
+    "role": "support",
+    "effect": "wipe-highlight",
+    "scene": "S9"
+  },
+  {
+    "text": "beda",
+    "startMs": 52460,
+    "endMs": 52820,
+    "role": "support",
+    "effect": "slot-roll",
+    "scene": "S9"
+  },
+  {
+    "text": "waktunya.",
+    "startMs": 52820,
+    "endMs": 53320,
+    "role": "keyword",
+    "effect": "split-merge",
+    "scene": "S9"
+  },
+  {
+    "text": "Tergantung",
+    "startMs": 53320,
+    "endMs": 54180,
+    "role": "keyword",
+    "effect": "slide-mask",
+    "scene": "S9"
+  },
+  {
+    "text": "tinggi",
+    "startMs": 54180,
+    "endMs": 54500,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S9"
+  },
+  {
+    "text": "rendahnya,",
+    "startMs": 54500,
+    "endMs": 55060,
+    "role": "keyword",
+    "effect": "split-merge",
+    "scene": "S9"
+  },
+  {
+    "text": "jauh",
+    "startMs": 55340,
+    "endMs": 55760,
+    "role": "keyword",
+    "effect": "blur-sharp",
+    "scene": "S9"
+  },
+  {
+    "text": "dekatnya,",
+    "startMs": 55760,
+    "endMs": 56300,
+    "role": "keyword",
+    "effect": "slide-mask",
+    "scene": "S9"
+  },
+  {
+    "text": "dan",
+    "startMs": 56580,
+    "endMs": 56640,
+    "role": "connector",
+    "effect": "slot-roll",
+    "scene": "S9"
+  },
+  {
+    "text": "besar",
+    "startMs": 56640,
+    "endMs": 57040,
+    "role": "support",
+    "effect": "blur-sharp",
+    "scene": "S9"
+  },
+  {
+    "text": "pipanya.",
+    "startMs": 57040,
+    "endMs": 57580,
+    "role": "keyword",
+    "effect": "slot-roll",
+    "scene": "S9"
+  },
+  {
+    "text": "Jadi",
+    "startMs": 57920,
+    "endMs": 58240,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S10"
+  },
+  {
+    "text": "sabar",
+    "startMs": 58480,
+    "endMs": 58780,
+    "role": "support",
+    "effect": "flip-3d",
+    "scene": "S10"
+  },
+  {
+    "text": "sebentar,",
+    "startMs": 58780,
+    "endMs": 59240,
+    "role": "keyword",
+    "effect": "slot-roll",
+    "scene": "S10"
+  },
+  {
+    "text": "ya.",
+    "startMs": 59240,
+    "endMs": 59480,
+    "role": "connector",
+    "effect": "split-merge",
+    "scene": "S10"
+  },
+  {
+    "text": "Info",
+    "startMs": 59860,
+    "endMs": 60220,
+    "role": "support",
+    "effect": "slide-mask",
+    "scene": "S10"
+  },
+  {
+    "text": "gangguan",
+    "startMs": 60220,
+    "endMs": 60720,
+    "role": "keyword",
+    "effect": "wipe-highlight",
+    "scene": "S10"
+  },
+  {
+    "text": "bisa",
+    "startMs": 60720,
+    "endMs": 60960,
+    "role": "connector",
+    "effect": "draw-underline",
+    "scene": "S10"
+  },
+  {
+    "text": "kamu",
+    "startMs": 60960,
+    "endMs": 61200,
+    "role": "keyword",
+    "effect": "mask-up",
+    "scene": "S10"
+  },
+  {
+    "text": "cek",
+    "startMs": 61200,
+    "endMs": 61540,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S10"
+  },
+  {
+    "text": "di",
+    "startMs": 61540,
+    "endMs": 61660,
+    "role": "connector",
+    "effect": "blur-sharp",
+    "scene": "S10"
+  },
+  {
+    "text": "aplikasi",
+    "startMs": 61660,
+    "endMs": 62140,
+    "role": "keyword",
+    "effect": "flip-3d",
+    "scene": "S10"
+  },
+  {
+    "text": "Tiray,",
+    "startMs": 62140,
+    "endMs": 62620,
+    "role": "keyword",
+    "effect": "blur-sharp",
+    "scene": "S10"
+  },
+  {
+    "text": "atau",
+    "startMs": 62800,
+    "endMs": 63320,
+    "role": "connector",
+    "effect": "tracking-lock",
+    "scene": "S10"
+  },
+  {
+    "text": "tanya",
+    "startMs": 63320,
+    "endMs": 63640,
+    "role": "support",
+    "effect": "slot-roll",
+    "scene": "S10"
+  },
+  {
+    "text": "lewat",
+    "startMs": 63640,
+    "endMs": 63980,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S10"
+  },
+  {
+    "text": "WhatsApp",
+    "startMs": 63980,
+    "endMs": 64340,
+    "role": "keyword",
+    "effect": "wipe-highlight",
+    "scene": "S10"
+  },
+  {
+    "text": "Tirta",
+    "startMs": 64340,
+    "endMs": 64820,
+    "role": "support",
+    "effect": "slot-roll",
+    "scene": "S10"
+  },
+  {
+    "text": "Ayu.",
+    "startMs": 64820,
+    "endMs": 65220,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S10"
+  },
+  {
+    "text": "Yuh",
+    "startMs": 65480,
+    "endMs": 65780,
+    "role": "support",
+    "effect": "spring-pop",
+    "scene": "S11"
+  },
+  {
+    "text": "buka",
+    "startMs": 65820,
+    "endMs": 66060,
+    "role": "keyword",
+    "effect": "split-merge",
+    "scene": "S11"
+  },
+  {
+    "text": "Tiray!",
+    "startMs": 66060,
+    "endMs": 66540,
+    "role": "support",
+    "effect": "mask-up",
+    "scene": "S11"
+  },
+  {
+    "text": "Monggo,",
+    "startMs": 66800,
+    "endMs": 67080,
+    "role": "support",
+    "effect": "blur-sharp",
+    "scene": "S11"
+  },
+  {
+    "text": "download",
+    "startMs": 67520,
+    "endMs": 67920,
+    "role": "keyword",
+    "effect": "slot-roll",
+    "scene": "S11"
+  },
+  {
+    "text": "aplikasinya!",
+    "startMs": 67920,
+    "endMs": 68620,
+    "role": "keyword",
+    "effect": "tracking-lock",
+    "scene": "S11"
+  }
+]
